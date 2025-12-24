@@ -1,0 +1,5 @@
+{
+  "name": "ArcFlow AI Document Extractor",
+  "description": "An AI-powered document automation tool to extract key information from uploaded documents (PDFs, DOCX) and streamline business workflows.",
+  "requestFramePermissions": []
+}
